@@ -22,8 +22,10 @@ COPY requirements.txt /app/
 RUN pip install --no-cache-dir -r requirements.txt
 
 COPY . /app/
+RUN chmod -R a+rX /app
 
-ENV PORT=8765
+ENV HOME=/tmp \
+    PORT=8765
 EXPOSE 8765
 
 CMD ["python", "pdf_engine.py", "--no-browser"]

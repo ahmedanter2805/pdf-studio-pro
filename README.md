@@ -1,4 +1,14 @@
-# PDF Studio Pro — All-in-One Offline PDF Editor & Converter
+---
+title: PDF Studio Pro
+emoji: 📄
+colorFrom: blue
+colorTo: indigo
+sdk: docker
+app_port: 8765
+pinned: false
+---
+
+# PDF Studio Pro — All-in-One Offline & Cloud PDF Editor & Converter
 
 A complete, 100% offline, high-precision PDF editor and converter combining **PDF-Studio.html** (browser engine with `pdf.js` + `pdf-lib` + `fontkit` + `bidi-js`) and **pdf_engine.py** (local FastAPI server powered by `PyMuPDF`, `pikepdf`, `pypdf`, `pdfplumber`, `pdf2docx`, `python-docx`, `openpyxl`, `python-pptx`, `reportlab`, `img2pdf`, `fontTools`, Windows Arabic/English OCR, LibreOffice, and Chrome).
 
