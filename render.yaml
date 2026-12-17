@@ -1,7 +1,7 @@
 services:
   - type: web
     name: pdf-studio-pro
-    env: docker
+    runtime: docker
     plan: free
     healthCheckPath: /api/health
     autoDeploy: true
